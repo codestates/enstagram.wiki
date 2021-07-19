@@ -5,3 +5,5 @@
 * 기획
   * [Requirements](https://github.com/codestates/enstagram/wiki/Requirements)
   * [Prototype](https://github.com/codestates/enstagram/wiki/Prototype)
+  * [DB schema](https://github.com/codestates/enstagram/wiki/DBschema)
+  * [Wireframe](https://github.com/codestates/enstagram/wiki/Wireframe)
