@@ -8,5 +8,7 @@
   * [DB schema](https://github.com/codestates/enstagram/wiki/DB-schema)
   * [Wireframe](https://github.com/codestates/enstagram/wiki/Wireframe)
   * [Flowchart](https://github.com/codestates/enstagram/wiki/Flowchart)
+  * [API](https://github.com/codestates/enstagram/wiki/API)
+
 
 
