@@ -1,6 +1,3 @@
-21.07.20 첫 번째
-***
-
 DB Link: [Schema](https://dbdiagram.io/d/60f5833f4ed9be1c05d2ec3f)
 
-![첫 스키마](https://user-images.githubusercontent.com/59477979/126246622-f9a30901-0cab-4505-9fe6-05e6709841f1.png)
+![스키마](https://user-images.githubusercontent.com/59477979/126284642-4c7c80b9-c18d-4efc-865a-1efa5f9bb5bc.png)
