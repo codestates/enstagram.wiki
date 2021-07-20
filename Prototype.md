@@ -6,3 +6,6 @@
 5. 회원 정보 수정 페이지
 6. 게시물 페이지(모달)
 ![](https://github.com/codestates/enstagram/blob/master/wireframe/login.jpeg)
+![](https://github.com/codestates/enstagram/blob/master/wireframe/main.jpeg)
+![](https://github.com/codestates/enstagram/blob/master/wireframe/main.jpeg)
+![](https://github.com/codestates/enstagram/blob/master/wireframe/main.jpeg)
