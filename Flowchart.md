@@ -1,2 +1,2 @@
-![](https://github.com/nayeonseo/tailwind-landing-page-template/blob/main/Enstagram%20Flowchart.png)Figma Link:
+![](https://user-images.githubusercontent.com/81895795/126297919-c144a883-d7a0-47fc-8a78-4de4f12557c8.png)Figma Link:
 https://www.figma.com/file/rIBJb0WVS1CyzhJAmdPehK/Enstagram-Flowchart?node-id=0%3A1
