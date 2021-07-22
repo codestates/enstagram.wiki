@@ -6,7 +6,7 @@
 * 작업한 내용
 
 ### **branch 이름 형식**
-* feat/기능
+* feature/기능
 * [참고 자료](https://hyeran-story.tistory.com/99)
 
 ### **변수 이름 - Camel_Case**
