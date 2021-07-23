@@ -8,8 +8,8 @@
 
 클라이언트 배포 URL
 
-http://enstagram-client.s3-website.ap-northeast-2.amazonaws.com/
-https://d1e0hhvqeb9lib.cloudfront.net/
+- http://enstagram-client.s3-website.ap-northeast-2.amazonaws.com/
+- https://d1e0hhvqeb9lib.cloudfront.net/
 
 서버 배포 URL
 
