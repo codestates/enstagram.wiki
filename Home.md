@@ -7,7 +7,9 @@
 - 팔로우, 언팔로우
 
 클라이언트 배포 URL
+
 http://enstagram-client.s3-website.ap-northeast-2.amazonaws.com/
 
 서버 배포 URL
-ec2-15-165-74-82.ap-northeast-2.compute.amazonaws.com
+
+http://ec2-15-165-74-82.ap-northeast-2.compute.amazonaws.com
