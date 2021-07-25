@@ -14,4 +14,4 @@
 서버 배포 URL
 
 http://ec2-15-165-74-82.ap-northeast-2.compute.amazonaws.com
-www.fpserver.click
+- https://www.fpserver.click
