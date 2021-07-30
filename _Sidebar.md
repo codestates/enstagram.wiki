@@ -9,7 +9,8 @@
   * [Wireframe](https://github.com/codestates/enstagram/wiki/Wireframe)
   * [Flowchart](https://github.com/codestates/enstagram/wiki/Flowchart)
   * [API](https://github.com/codestates/enstagram/wiki/API)
-  * [KPT](https://github.com/codestates/enstagram/wiki/KPT)
+* KPT
+
 
 
 
