@@ -9,8 +9,6 @@
   * [Wireframe](https://github.com/codestates/enstagram/wiki/Wireframe)
   * [Flowchart](https://github.com/codestates/enstagram/wiki/Flowchart)
   * [API](https://github.com/codestates/enstagram/wiki/API)
-* KPT
-  * [전지호](https://github.com/codestates/enstagram/wiki/%EC%A0%84%EC%A7%80%ED%98%B8)
 
 
 
