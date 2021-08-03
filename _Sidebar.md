@@ -1,8 +1,8 @@
-[홈](https://github.com/codestates/enstagram/wiki/)
-팀
+* [홈](https://github.com/codestates/enstagram/wiki/)
+* 팀
   * [Team Rule](https://github.com/codestates/enstagram/wiki/Team-Rule)
 
-기획
+* 기획
   * [Requirements](https://github.com/codestates/enstagram/wiki/Requirements)
   * [Prototype](https://github.com/codestates/enstagram/wiki/Prototype)
   * [DB schema](https://github.com/codestates/enstagram/wiki/DB-schema)
